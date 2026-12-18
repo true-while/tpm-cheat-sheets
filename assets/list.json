@@ -19,6 +19,7 @@ layout: null
     {"number": "AI-3002", "title": "Create an intelligent document processing solution", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},
     {"number": "AI-3003", "title": "Build a natural language processing solution with Azure AI Language", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},
     {"number": "AI-3004", "title": "Build an Azure AI Vision solution", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},
+    {"number": "AI-3008", "title": "Extract Insights from Visual Data on Azure", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},
     {"number": "AI-3016", "title": "Develop custom copilots with Azure AI Studio", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},    {"number": "AI-3017", "title": "Microsoft AI for business leaders", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-r.html"},
     {"number": "AI-3018", "title": "Copilot Foundations", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-r.html"},    {"number": "AI-3019", "title": "Build AI Apps with Azure Database for PostgreSQL", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-r.html"},
     {"number": "AI-3022", "title": "Implement AI Skills in Azure AI Search", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table.html"},
