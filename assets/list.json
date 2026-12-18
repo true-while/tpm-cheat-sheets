@@ -9,6 +9,8 @@ layout: null
     {"number": "AB-900", "title": "Introduction to M365 and AI admin", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/mod-table.html"},
     {"number": "AB-620", "title": "Design and build integrated AI agent solutions in Copilot Studio", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/mod-table.html"},
     {"number": "AB-6008", "title": "Delegate work with AI", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/mod-table.html"},
+    {"number": "AB-6010", "title": "Understand AI spend and measure value in M365", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/mod-table.html"},
+    {"number": "AB-650", "title": "Administer M365 and AI services", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/mod-table.html"},
     {"number": "AI-901", "title": "Introduction to AI in Azure", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-arb.html"},
     {"number": "AI-103", "title": "Azure AI App and Agent Developer", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-arb.html"},
     {"number": "AI-200", "title": "Develop AI cloud solutions on Azure", "url": "https://true-while.github.io/tpm-cheat-sheets/docs/ai-table-arb.html"},
